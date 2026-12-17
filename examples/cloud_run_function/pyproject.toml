@@ -3,7 +3,7 @@ name = "cloud-run-function"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
-  "functions-framework>=3,<4",
+  "functions-framework>=3.10.3,<4",
   "google-cloud-bigquery",
 ]
 
